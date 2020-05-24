@@ -5,7 +5,7 @@ The "readme.md" file in this project has 2 links to the CEF binaries with all th
 
 Once you have downloaded the CEF binaries package you'll need to decompress it. Then copy the _contents_ of the "**Release**" and "**Resources**" directories inside the "**bin**" directory of CEF4Delphi.
 
-All the demos create the EXE inside the "bin" directory and the final layout looks like this : 
+All the demos create the EXE file inside the "bin" directory and the final layout looks like this : 
 ![cef4delphi layout](https://www.briskbard.com/images/ceflayout.png)
 
 Additional notes : 
