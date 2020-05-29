@@ -4,4 +4,3 @@ The future plans for this project include :
 * Investigate if we can use "Views" instead of a reparented form in Firemonkey. The SimpleFMXBrowser demo uses a TFMXWindowParent to host a browser but it should be possible to use a View directly.
 * Add Linux support. CEF4Delphi has most of the code necessary to make it compatible with Linux if you use Lazarus/FPC but we still have some issues to fix. 
 * Add MacOS support. CEF4Delphi received some code contributions to build it with a MacOS target in Delphi but it still needs a lot more code. 
-* Check and fix possible compatibility issues with Delphi 10.4, if any.
