@@ -1,0 +1,5 @@
+CEF4Delphi is used in many projects but this list was added to the wiki recently and it's still growing.
+
+If you want to add a link to your project just send me an email message or create a thread in our forum with all the details.
+
+* [BriskBard](https://www.briskbard.com/)
