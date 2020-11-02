@@ -1,6 +1,7 @@
 CEF4Delphi is available in _Online Package Manager_ but you will need to install the DCPCrypt package first.
 
-To install CEF4Delphi from the Online Package Manager click on the "Package" menu and select the "Online Package Manager" option. Then select "CEF4Delphi" and click on the "Install" button at the bottom of that window.
+To install CEF4Delphi from the Online Package Manager click on the "Package" menu and select the "Online Package Manager" option. 
+First select "DCPcrypt" and click the "Install" button because CEF4Delphi needs that package. Then select "CEF4Delphi" and click on the "Install" button at the bottom of that window.
 
 To compile and install CEF4Delphi in Lazarus manually you need to follow these steps :
 
