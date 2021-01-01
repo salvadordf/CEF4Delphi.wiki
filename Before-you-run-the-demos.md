@@ -5,7 +5,7 @@ The "readme.md" file in this project has 2 links to the CEF binaries with all th
 
 Once you have downloaded the CEF binaries package you'll need to decompress it. Then copy the _contents_ of the "**Release**" and "**Resources**" directories inside the "**bin**" directory of CEF4Delphi.
 
-All the demos create the EXE file inside the "bin" directory and the final layout looks like this : 
+All the demos create the executable file inside the "bin" directory and the final layout looks like this in Windows : 
 
 
 ![cef4delphi layout](https://www.briskbard.com/images/ceflayout.png)
@@ -13,3 +13,4 @@ All the demos create the EXE file inside the "bin" directory and the final layou
 Additional notes : 
 * If you copy the "Debug" directory instead of the "Release" directory you will have unexpected issues.
 * CEF evolves quickly and each CEF4Delphi version needs a specific version of the CEF binaries. Always use the links in the "readme.md" file to download the right CEF binaries.
+* The CEF binaries for Linux include the debug symbols. This is useful for debugging but it's necessary to remove them in the final build executing this command in a Linux console : `strip libcef.so`
