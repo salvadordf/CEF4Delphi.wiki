@@ -13,4 +13,4 @@ All the demos create the executable file inside the "bin" directory and the fina
 Additional notes : 
 * If you copy the "Debug" directory instead of the "Release" directory you will have unexpected issues.
 * CEF evolves quickly and each CEF4Delphi version needs a specific version of the CEF binaries. Always use the links in the "readme.md" file to download the right CEF binaries.
-* The CEF binaries for Linux include the debug symbols. This is useful for debugging but it's necessary to remove them in the final build executing this command in a Linux console : `strip libcef.so`
+* The CEF binaries for Linux include the debug symbols. This is useful for debugging but it's necessary to remove them in the final build by executing this command in a Linux console : `strip libcef.so` . Removing the debug symbols from the CEF binaries for Linux will reduce their size considerably and they will also load much faster.
