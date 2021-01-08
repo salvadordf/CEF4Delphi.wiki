@@ -1,7 +1,10 @@
 All CEF4Delphi applications need the CEF libraries and some other data files in order to run.
 
-The "readme.md" file in this project has 2 links to the CEF binaries with all those files. 
-32 bits applications will use the CEF binaries found in the "32 bits" link, while the 64 bits applications will use the CEF binaries in the "64 bits" link.
+The "readme.md" file in this project has several links to the CEF binaries with all those files. 
+
+32 bits applications for Windows will use the CEF binaries found in the "Windows 32 bits" link, while the 64 bits applications for Windows will use the CEF binaries in the "Windows 64 bits" link. 
+
+Linux applications require the CEF binaries starting with "Linux" and they also have to use the appropiate link depending on the CPU type (x86/ARM) and bitness (32/64).
 
 Once you have downloaded the CEF binaries package you'll need to decompress it. Then copy the _contents_ of the "**Release**" and "**Resources**" directories inside the "**bin**" directory of CEF4Delphi.
 
