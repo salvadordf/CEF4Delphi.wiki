@@ -6,12 +6,85 @@ The "readme.md" file in this project has several links to the CEF binaries with 
 
 Linux applications require the CEF binaries available in the links starting with "Linux" and they also have to use the appropiate link depending on the CPU type (x86/ARM) and bitness (32/64).
 
-Once you have downloaded the CEF binaries package you'll need to decompress it. Then copy the _contents_ of the "**Release**" and "**Resources**" directories inside the "**bin**" directory of CEF4Delphi.
+Once you have downloaded the CEF binaries package you'll need to decompress it. In the case of Windows and Linux you have to copy the _contents_ of the "**Release**" and "**Resources**" directories inside the "**bin**" directory of CEF4Delphi.
 
 All the demos create the executable file inside the "bin" directory and the final layout looks like this in Windows : 
 
 
 ![cef4delphi layout](https://www.briskbard.com/images/ceflayout.png)
+
+In Linux it looks like this :
+
+
+![cef4delphi layout](https://www.briskbard.com/images/ceflayoutlinux.png)
+
+MacOS app bundles must have the right directory structure and contents. In this case you have to decompress the CEF binaries package and copy the _contents_ of the "**Release/Chromium Embedded Framework.framework**" directory into the "**appname.app/Contents/Frameworks/Chromium Embedded Framework.framework/**" directory. 
+
+Additionally, you the MacOS demos need to have 4 helpers inside the "**appname.app/Contents/Frameworks/**" directory with the following names : 
+* appname Helper.app
+* appname Helper (GPU).app
+* appname Helper (Plugin).app
+* appname Helper (Renderer).app
+
+The final layout of a MacOS app bundle with the CEF binaries and the 4 helpers looks like this : 
+
+    appname.app/
+    Contents/
+        Frameworks/
+            Chromium Embedded Framework.framework/
+                Chromium Embedded Framework
+                Libraries/
+                    libEGL.dylib
+                    libGLESv2.dylib
+                    libswiftshader_libEGL.dylib
+                    libswiftshader_libGLESv2.dylib
+                    libvk_swiftshader.dylib
+                    vk_swiftshader_icd.json
+                Resources/
+                    chrome_100_percent.pak
+                    chrome_200_percent.pak
+                    resources.pak.pak
+                    Info.plist
+                    icudtl.dat
+                    snapshot_blob.bin
+                    v8_context_snapshot.x86_64.bin
+                    en.lproj/
+                        locale.pak
+                    es.lproj/ 
+                        locale.pak
+                    ****.lproj/ 
+                        locale.pak
+            appname Helper.app/
+                Contents/
+                    Info.plist
+                    MacOS/
+                        appname Helper 
+                    Pkginfo
+            appname Helper (GPU).app/
+                Contents/
+                    Info.plist
+                    MacOS/
+                        appname Helper (GPU)
+                    Pkginfo
+            appname Helper (Plugin).app/
+                Contents/
+                    Info.plist
+                    MacOS/
+                        appname Helper (Plugin) 
+                    Pkginfo
+            appname Helper (Renderer).app/
+                Contents/
+                    Info.plist
+                    MacOS/
+                        appname Helper (Renderer) 
+                    Pkginfo
+        Info.plist
+        MacOS/
+            appname
+        Pkginfo
+        Resources/
+            binding.html, ... 
+
 
 Additional notes : 
 * If you copy the "Debug" directory instead of the "Release" directory you will have unexpected issues.
