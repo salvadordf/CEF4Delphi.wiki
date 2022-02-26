@@ -1,20 +1,21 @@
-To build and install CEF4Delphi in the latest version of Delphi you need to follow these steps :
+To build and install CEF4Delphi in Delphi XE, XE2, XE3, XE4, XE6, XE7, XE8, 10, 10.1, 10.2, 10.3, 10.4 or 11 you need to follow these steps :
 
 * Download the latest version of CEF4Delphi from [GitHub](https://github.com/salvadordf/CEF4Delphi).
 * Decompress CEF4Delphi into a directory and make sure your user has write privileges in that directory.
 * Run Delphi.
-* Add the CEF4Delphi's source directory to the Library path in Delphi inside the Tools->Options menu. The Options window will show up and there you have to click on Environment Options->Delphi Options->Library, select the right platform (32 or 64 bits) and add directory in Library path.
-* Open the file CEF4Delphi.dproj from Delphi if you only want the VCL components. If you want VCL and FireMonkey (FMX) components, open CEF4Delphi_FMX.dproj.
-* Right-click on the CEF4Delphi.bpl icon inside the Project manager and select the Build option.
-* Right-click on the CEF4Delphi.bpl icon inside the Project manager and select the Install option.
+* Open the **CEF4Delphi_group.groupproj** group file.
+* Click the "Project -> Build All Projects..." menu option.
+* Right-click on the CEF4Delphi_desingtime.bpl icon inside the Project manager and select the Install option.
 
 
-To compile and install CEF4Delphi in Delphi 7 you need to follow these steps :
+To compile and install CEF4Delphi in Delphi 7, 8, 2005, 2006, 2007, 2009 or 2010 you need to follow these steps :
 
 * Download the latest version of CEF4Delphi from [GitHub](https://github.com/salvadordf/CEF4Delphi).
 * Decompress CEF4Delphi into a directory and make sure your user has write privileges in that directory.
 * Run Delphi.
-* Add the CEF4Delphi's source directory to the Library path in Delphi inside the Tools->Environment options menu. The Environment Options window will show up and there you have to select the Library tab to modify the Library path.
-* Open the file CEF4Delphi_D7.dpk from Delphi.
+* Open the file **CEF4Delphi.dpk**.
 * Click on the Compile button.
 * Click on the Install button.
+
+
+CEF4Delphi.dpk only has VCL components but CEF4Delphi_group.groupproj has VCL and FMX components.
