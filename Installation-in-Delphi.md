@@ -4,7 +4,7 @@ To build and install CEF4Delphi in Delphi XE2, XE3, XE4, XE6, XE7, XE8, 10, 10.1
 * Decompress CEF4Delphi into a directory and make sure your user has write privileges in that directory.
 * Run Delphi.
 * Open the **CEF4Delphi_group.groupproj** group file.
-* Click the "Project -> Build All Projects..." menu option. Some Delphi versions may require that you build CEF4DelphiVCLRTL.bpl, CEF4DelphiFMXRTL.bpl and CEF4Delphi_designtime.bpl individually.
+* Click the "Project -> Build All Projects..." menu option. Some Delphi versions may require that you build CEF4DelphiVCLRTL.bpl, CEF4DelphiFMXRTL.bpl and CEF4Delphi_designtime.bpl individually (in that order).
 * Right-click on the CEF4Delphi_desingtime.bpl icon inside the Project manager and select the Install option.
 
 
