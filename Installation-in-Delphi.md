@@ -1,4 +1,4 @@
-To build and install CEF4Delphi in Delphi XE2, XE3, XE4, XE6, XE7, XE8, 10, 10.1, 10.2, 10.3, 10.4, 11, 11.1, 11.2 or 12 you need to follow these steps :
+To build and install CEF4Delphi in Delphi XE2, XE3, XE4, XE6, XE7, XE8, 10, 11 or 12 you need to follow these steps :
 
 * Download the latest version of CEF4Delphi from [GitHub](https://github.com/salvadordf/CEF4Delphi).
 * Decompress CEF4Delphi into a directory and make sure your user has write privileges in that directory.
