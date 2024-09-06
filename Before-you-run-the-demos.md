@@ -20,11 +20,12 @@ In Linux it looks like this :
 
 MacOS app bundles must have the right directory structure and contents. In this case you have to decompress the CEF binaries package and copy the _contents_ of the "**Release/Chromium Embedded Framework.framework**" directory into the "**appname.app/Contents/Frameworks/Chromium Embedded Framework.framework/**" directory. 
 
-Additionally, you the MacOS demos need to have 4 helpers inside the "**appname.app/Contents/Frameworks/**" directory with the following names : 
+Additionally, you the MacOS demos need to have 5 helpers inside the "**appname.app/Contents/Frameworks/**" directory with the following names : 
 * appname Helper.app
 * appname Helper (GPU).app
 * appname Helper (Plugin).app
 * appname Helper (Renderer).app
+* appname Helper (Alerts).app
 
 The final layout of a MacOS app bundle with the CEF binaries and the 4 helpers looks like this : 
 
@@ -77,6 +78,12 @@ The final layout of a MacOS app bundle with the CEF binaries and the 4 helpers l
                     Info.plist
                     MacOS/
                         appname Helper (Renderer) 
+                    Pkginfo
+            appname Helper (Alerts).app/
+                Contents/
+                    Info.plist
+                    MacOS/
+                        appname Helper (Alerts) 
                     Pkginfo
         Info.plist
         MacOS/
