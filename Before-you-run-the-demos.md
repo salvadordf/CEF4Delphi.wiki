@@ -8,26 +8,30 @@ Linux applications require the CEF binaries available in the links starting with
 
 Once you have downloaded the CEF binaries package you'll need to decompress it. In the case of Windows and Linux you have to copy the _contents_ of the "**Release**" and "**Resources**" directories inside the "**bin**" directory of CEF4Delphi.
 
+### Windows
 All the demos create the executable file inside the "bin" directory and the final layout looks like this in Windows : 
 
 
 ![cef4delphi layout](https://www.briskbard.com/images/ceflayout.png)
 
+### Linux
 In Linux it looks like this :
-
 
 ![cef4delphi layout](https://www.briskbard.com/images/ceflayoutlinux.png)
 
-MacOS app bundles must have the right directory structure and contents. In this case you have to decompress the CEF binaries package and copy the _contents_ of the "**Release/Chromium Embedded Framework.framework**" directory into the "**appname.app/Contents/Frameworks/Chromium Embedded Framework.framework/**" directory. 
+The CEF binaries for Linux include the debug symbols. This is useful for debugging but it's necessary to remove them in the final build by executing this command in a Linux console window : `strip libcef.so` . Removing the debug symbols from the CEF binaries for Linux will reduce their size considerably and they will also load much faster.
 
-Additionally, you the MacOS demos need to have 5 helpers inside the "**appname.app/Contents/Frameworks/**" directory with the following names : 
+### macOS
+macOS app bundles must have the right directory structure and contents. In this case you have to decompress the CEF binaries package and copy the _contents_ of the "**Release/Chromium Embedded Framework.framework**" directory into the "**appname.app/Contents/Frameworks/Chromium Embedded Framework.framework/**" directory. 
+
+Additionally, you the macOS demos need to have 5 helpers inside the "**appname.app/Contents/Frameworks/**" directory with the following names : 
 * appname Helper.app
 * appname Helper (GPU).app
 * appname Helper (Plugin).app
 * appname Helper (Renderer).app
 * appname Helper (Alerts).app
 
-The final layout of a MacOS app bundle with the CEF binaries and the 4 helpers looks like this : 
+The final layout of a macOS app bundle with the CEF binaries and the 4 helpers looks like this : 
 
     appname.app/
     Contents/
@@ -92,8 +96,9 @@ The final layout of a MacOS app bundle with the CEF binaries and the 4 helpers l
         Resources/
             binding.html, ... 
 
+### Notarization in macOS
+Notarization under macOS 14 Sonoma now requires target for 10.9+. If you use Lazarus, read [this forum thread](https://forum.lazarus.freepascal.org/index.php/topic,64740.0.html) for more details and use the **-WM11.0** custom option in the project options as described in [this issue.](https://github.com/salvadordf/CEF4Delphi/issues/527)
 
-Additional notes : 
+### Additional notes : 
 * If you copy the "Debug" directory instead of the "Release" directory you will have unexpected issues.
 * CEF evolves quickly and each CEF4Delphi version needs a specific version of the CEF binaries. Always use the links in the "readme.md" file to download the right CEF binaries.
-* The CEF binaries for Linux include the debug symbols. This is useful for debugging but it's necessary to remove them in the final build by executing this command in a Linux console window : `strip libcef.so` . Removing the debug symbols from the CEF binaries for Linux will reduce their size considerably and they will also load much faster.
