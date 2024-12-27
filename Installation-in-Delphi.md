@@ -36,3 +36,7 @@ In case you have installed multiple Delphi versions in the same computer and you
 
 If all installed Delphi version are 10.4.1 or newer the easiest solution is to set the _LIB suffix_ option to $(Auto)
 ![s8ou6](https://github.com/salvadordf/CEF4Delphi/assets/17946341/67e1e667-6a9e-46b2-9cc4-548a0dc568a9)
+
+This YouTube video shows how to install CEF4Delphi in Delphi 12. Enable the subtitles if you don't understand Spanish.
+
+[![CEF4Delphi installation in Delphi 12](https://i.ytimg.com/vi/9G19jfSumW4/hqdefault.jpg?sqp=-oaymwE2CPYBEIoBSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARg_IFsocjAP&amp;rs=AOn4CLCbgQPOyVanfzvsfE8kngPtzms8sg)](https://www.youtube.com/watch?v=9G19jfSumW4)
