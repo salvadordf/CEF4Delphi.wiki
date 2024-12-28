@@ -6,3 +6,6 @@
 
 * Why can't I play some videos?
   * Due to licensing issues and the US patent law, the CEF binaries available at Spotify have the proprietary codecs disabled. If you use those binaries, any website that offers media using H264 won't work. In case you need to use those codecs, you can build the CEF binaries yourself as described in [this forum thread](https://www.briskbard.com/forum/viewtopic.php?f=10&p=4800).
+
+* What was the last CEF4Delphi version that supported Windows 7?
+  * [Google also announced](https://support.google.com/chrome/thread/185534985/sunsetting-support-for-windows-7-8-1-in-early-2023?hl=en) that Chromium would not support Windows 7, 8.0 or 8.1 in 2022. The last version of CEF with Windows 7 support was CEF 109 and [this is the last CEF4Delphi release](https://github.com/salvadordf/CEF4Delphi/releases/tag/109.0.5414.120) with Windows 7 support.
