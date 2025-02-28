@@ -11,8 +11,11 @@ Once you have downloaded the CEF binaries package you'll need to decompress it. 
 ### Windows
 All the demos create the executable file inside the "bin" directory and the final layout looks like this in Windows : 
 
+![cef4delphi layout](https://www.briskbard.com/images/ceflayout32bits.png)
+32 bits
 
 ![cef4delphi layout](https://www.briskbard.com/images/ceflayout.png)
+64 bits
 
 ### Linux
 In Linux it looks like this :
