@@ -48,17 +48,14 @@ The final layout of a macOS app bundle with the CEF binaries and the 4 helpers l
                 Libraries/
                     libEGL.dylib
                     libGLESv2.dylib
-                    libswiftshader_libEGL.dylib
-                    libswiftshader_libGLESv2.dylib
                     libvk_swiftshader.dylib
                     vk_swiftshader_icd.json
                 Resources/
                     chrome_100_percent.pak
                     chrome_200_percent.pak
-                    resources.pak.pak
+                    resources.pak
                     Info.plist
                     icudtl.dat
-                    snapshot_blob.bin
                     v8_context_snapshot.x86_64.bin
                     en.lproj/
                         locale.pak
