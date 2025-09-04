@@ -7,6 +7,7 @@ To build and install CEF4Delphi in Delphi XE2, XE3, XE4, XE6, XE7, XE8, 10, 11 o
 * Click the "Project -> Build All Projects..." menu option. Some Delphi versions may require that you build CEF4DelphiVCLRTL.bpl, CEF4DelphiFMXRTL.bpl and CEF4Delphi_designtime.bpl individually (in that order).
 * Right-click on the CEF4Delphi_desingtime.bpl icon inside the Project manager and select the Install option.
 
+**Note**: The Delphi IDE is a 32 bits application and all components should be installed using a 32 bits target. Only [the new 64 bits IDE in Delphi 12.3 or newer](https://blogs.embarcadero.com/new-in-rad-studio-12-3-64-bit-ide-initial-release/) can install components in 64 bits. You can build your applications in 32 bits and 64 bits normally with CEF4Delphi using Delphi XE2 or newer.
 
 To compile and install CEF4Delphi in Delphi 6, 7, 8, 2005, 2006, 2007, 2009, 2010 or XE you need to follow these steps :
 
