@@ -11,3 +11,5 @@ If you want to add a link to your project just send me an email message or creat
 * [WPP4Delphi](https://github.com/wppconnect-team/WPP4Delphi)
 * [Keyman](https://github.com/keymanapp/keyman)
 * [TInject](https://github.com/mikelustosa/Projeto-TInject)
+* [XComponents](https://github.com/Steve--W/XComponents)
+* [WBotCE](https://github.com/OpenSourceCommunityBrasil/WBotCE)
