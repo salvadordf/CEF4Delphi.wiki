@@ -13,3 +13,4 @@ If you want to add a link to your project just send me an email message or creat
 * [TInject](https://github.com/mikelustosa/Projeto-TInject)
 * [XComponents](https://github.com/Steve--W/XComponents)
 * [WBotCE](https://github.com/OpenSourceCommunityBrasil/WBotCE)
+* [TrayBrowser](https://github.com/AlexAT/traybrowser/)
