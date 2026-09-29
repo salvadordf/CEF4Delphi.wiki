@@ -11,12 +11,12 @@ Once you have downloaded the CEF binaries package you'll need to decompress it. 
 ### Windows
 All the demos create the executable file inside the "bin" directory and the final layout looks like this in Windows : 
 
-![cef4delphi layout](https://www.briskbard.com/images/ceflayout32bits.png)
+![cef4delphi 32 bits layout](https://www.briskbard.com/images/ceflayout32bits.png)
 
 32 bits
 
 
-![cef4delphi layout](https://www.briskbard.com/images/ceflayout.png)
+![cef4delphi 64 bits layout](https://www.briskbard.com/images/ceflayout.png)
 
 64 bits
 
@@ -46,16 +46,17 @@ The final layout of a macOS app bundle with the CEF binaries and the 4 helpers l
             Chromium Embedded Framework.framework/
                 Chromium Embedded Framework
                 Libraries/
-                    libEGL.dylib
-                    libGLESv2.dylib
+                    libcef_sandbox.dylib
                     libvk_swiftshader.dylib
+                    libvulkan.dylib
                     vk_swiftshader_icd.json
                 Resources/
                     chrome_100_percent.pak
                     chrome_200_percent.pak
-                    resources.pak
-                    Info.plist
+                    gpu_shader_cache.bin
                     icudtl.dat
+                    Info.plist
+                    resources.pak
                     v8_context_snapshot.x86_64.bin
                     en.lproj/
                         locale.pak
