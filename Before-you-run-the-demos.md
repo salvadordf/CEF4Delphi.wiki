@@ -11,9 +11,11 @@ Once you have downloaded the CEF binaries package you'll need to decompress it. 
 ### Windows
 All the demos create the executable file inside the "bin" directory and the final layout looks like this in Windows : 
 
+
 <img width="157" height="275" alt="ceflayout32bits" src="https://github.com/user-attachments/assets/d42a6d6a-1b30-4417-b950-61c993027534" />
 
 32 bits
+
 
 <img width="156" height="316" alt="ceflayout" src="https://github.com/user-attachments/assets/9ad6c2b3-c31b-4b84-9319-dcb23cae6aaf" />
 
@@ -22,6 +24,7 @@ All the demos create the executable file inside the "bin" directory and the fina
 
 ### Linux
 In Linux it looks like this :
+
 <img width="180" height="266" alt="ceflayoutlinux" src="https://github.com/user-attachments/assets/7e952ebe-1d29-4e7f-bb31-43d9744be421" />
 
 The CEF binaries for Linux include the debug symbols. This is useful for debugging but it's necessary to remove them in the final build by executing this command in a Linux console window : `strip libcef.so` . Removing the debug symbols from the CEF binaries for Linux will reduce their size considerably and they will also load much faster.
